@@ -1,0 +1,61 @@
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ProgressBar?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<StackPane xmlns:fx="http://javafx.com/fxml/1"
+           fx:controller="com.elysium.rpg.ui.TownController"
+           styleClass="screen">
+    <ImageView fx:id="townBackgroundImage" preserveRatio="false"
+               fitWidth="960" fitHeight="640"/>
+
+    <BorderPane styleClass="town-overlay">
+        <padding>
+            <Insets bottom="16" left="16" right="16" top="16"/>
+        </padding>
+
+        <top>
+            <Label text="=== KOTA ELYSIUM ===" styleClass="title" BorderPane.alignment="CENTER"/>
+        </top>
+
+        <left>
+            <VBox spacing="8" styleClass="card" prefWidth="280">
+                <padding>
+                    <Insets bottom="16" left="16" right="16" top="16"/>
+                </padding>
+                <ImageView fx:id="townHeroImage" fitWidth="128" fitHeight="128"
+                           preserveRatio="true" styleClass="pixel-portrait"/>
+                <Label fx:id="nameLabel" styleClass="hero-name"/>
+                <Label fx:id="levelLabel"/>
+                <Label fx:id="hpLabel"/>
+                <ProgressBar fx:id="hpBar" prefWidth="240" styleClass="hero-hp"/>
+                <Label fx:id="mpLabel"/>
+                <ProgressBar fx:id="mpBar" prefWidth="240" styleClass="mana"/>
+                <Label fx:id="goldLabel" styleClass="gold-text"/>
+                <Label fx:id="timeLabel" styleClass="time-label"/>
+            </VBox>
+        </left>
+
+        <center>
+            <VBox alignment="CENTER" spacing="12">
+                <Button text="Bertarung" onAction="#onFight" styleClass="primary-button" prefWidth="240"/>
+                <Button text="Inventory" onAction="#onInventory" prefWidth="240"/>
+                <Button text="Istirahat" onAction="#onRest" prefWidth="240"/>
+                <Button text="Toko" onAction="#onShop" prefWidth="240"/>
+                <Button text="Keluar" onAction="#onExit" styleClass="danger-button" prefWidth="240"/>
+            </VBox>
+        </center>
+
+        <bottom>
+            <VBox alignment="CENTER" spacing="4">
+                <Label fx:id="messageLabel" styleClass="hint-label" wrapText="true"
+                       BorderPane.alignment="CENTER"/>
+                <Label text="Pilih aksi untuk melanjutkan petualangan." BorderPane.alignment="CENTER"/>
+            </VBox>
+        </bottom>
+    </BorderPane>
+</StackPane>

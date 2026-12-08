@@ -1,0 +1,65 @@
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.elysium.rpg.ui.InventoryController"
+            styleClass="screen">
+    <padding>
+        <Insets bottom="16" left="16" right="16" top="16"/>
+    </padding>
+
+    <top>
+        <Label text="=== INVENTORY ===" styleClass="title" BorderPane.alignment="CENTER"/>
+    </top>
+
+    <center>
+        <HBox spacing="16">
+            <VBox spacing="8" prefWidth="300" styleClass="card">
+                <padding>
+                    <Insets bottom="16" left="16" right="16" top="16"/>
+                </padding>
+                <ImageView fx:id="portraitImage" fitWidth="128" fitHeight="128"
+                           preserveRatio="true" styleClass="pixel-portrait"/>
+                <Label fx:id="nameLabel" styleClass="hero-name"/>
+                <Label fx:id="jobLabel"/>
+                <Label fx:id="goldLabel" styleClass="gold-text"/>
+                <Label fx:id="attackLabel"/>
+                <Label fx:id="defenseLabel"/>
+                <HBox spacing="8" styleClass="equipment-icons">
+                    <ImageView fx:id="weaponIcon" fitWidth="40" fitHeight="40"
+                               preserveRatio="true" styleClass="pixel-portrait"/>
+                    <ImageView fx:id="armorIcon" fitWidth="40" fitHeight="40"
+                               preserveRatio="true" styleClass="pixel-portrait"/>
+                    <VBox>
+                        <Label fx:id="weaponLabel"/>
+                        <Label fx:id="armorLabel"/>
+                    </VBox>
+                </HBox>
+                <Label fx:id="countLabel" styleClass="hint-label"/>
+            </VBox>
+
+            <VBox spacing="8" VBox.vgrow="ALWAYS">
+                <Label text="Barang yang dibawa" styleClass="section-title"/>
+                <ListView fx:id="inventoryList" prefWidth="380" prefHeight="390"
+                          VBox.vgrow="ALWAYS"/>
+                <HBox spacing="8">
+                    <Button fx:id="equipButton" text="Equip" onAction="#onEquip"
+                            styleClass="primary-button" prefWidth="120"/>
+                    <Button fx:id="useButton" text="Pakai" onAction="#onUse"
+                            prefWidth="120"/>
+                </HBox>
+                <Label fx:id="messageLabel" styleClass="hint-label" wrapText="true"/>
+            </VBox>
+        </HBox>
+    </center>
+
+    <bottom>
+        <Button text="Kembali ke Kota" onAction="#onBack" BorderPane.alignment="CENTER"/>
+    </bottom>
+</BorderPane>

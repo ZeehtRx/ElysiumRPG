@@ -1,0 +1,225 @@
+.root {
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+    -fx-font-size: 13px;
+    -fx-background-color: #14161f;
+    -fx-text-fill: #e8e8ef;
+}
+
+.screen {
+    -fx-background-color: linear-gradient(to bottom, #171a26, #0e1017);
+}
+
+.title {
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #f5c451;
+}
+
+.subtitle {
+    -fx-font-size: 16px;
+    -fx-text-fill: #b9bed0;
+}
+
+.section-title {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #8fd3ff;
+}
+
+.hero-name {
+    -fx-font-size: 17px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #9ee37d;
+}
+
+.enemy-name {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #ff8a80;
+}
+
+.preview {
+    -fx-font-size: 14px;
+    -fx-text-fill: #d8c3a5;
+}
+
+.gold-text {
+    -fx-text-fill: #ffd54f;
+    -fx-font-weight: bold;
+}
+
+.card {
+    -fx-background-color: #202434;
+    -fx-background-radius: 12;
+    -fx-border-color: #39405c;
+    -fx-border-radius: 12;
+}
+
+.enemy-card {
+    -fx-background-color: #331f28;
+    -fx-background-radius: 12;
+    -fx-border-color: #6b3a4a;
+    -fx-border-radius: 12;
+}
+
+.button {
+    -fx-background-color: #2c3450;
+    -fx-text-fill: #eef1ff;
+    -fx-background-radius: 8;
+    -fx-border-color: #4c587f;
+    -fx-border-radius: 8;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #3a4569;
+}
+
+.button:pressed {
+    -fx-background-color: #232a42;
+}
+
+.primary-button {
+    -fx-background-color: #2e7d5b;
+    -fx-border-color: #46a87c;
+}
+
+.primary-button:hover {
+    -fx-background-color: #38956d;
+}
+
+.danger-button {
+    -fx-background-color: #8a3b46;
+    -fx-border-color: #b85764;
+}
+
+.danger-button:hover {
+    -fx-background-color: #a34855;
+}
+
+.progress-bar > .track {
+    -fx-background-color: #0c0e15;
+    -fx-background-radius: 8;
+}
+
+.progress-bar > .bar {
+    -fx-background-color: linear-gradient(to right, #66bb6a, #a5d6a7);
+    -fx-background-radius: 8;
+}
+
+.progress-bar.mana > .bar {
+    -fx-background-color: linear-gradient(to right, #42a5f5, #90caf9);
+}
+
+.progress-bar.hero-hp > .bar {
+    -fx-background-color: linear-gradient(to right, #43a047, #9ccc65);
+}
+
+.progress-bar.enemy-hp > .bar {
+    -fx-background-color: linear-gradient(to right, #c62828, #ff8a80);
+}
+
+.text-area {
+    -fx-control-inner-background: #121622;
+    -fx-background-color: #121622;
+    -fx-background-radius: 10;
+    -fx-border-color: #39405c;
+    -fx-border-width: 1.5;
+    -fx-border-radius: 10;
+    -fx-text-fill: #e4e8f5;
+    -fx-highlight-fill: #3a5f8a;
+    -fx-highlight-text-fill: #ffffff;
+    -fx-font-family: "Consolas", "Courier New", monospace;
+    -fx-font-size: 13px;
+    -fx-padding: 4;
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+}
+
+.text-area:focused {
+    -fx-border-color: #5c73a8;
+}
+
+.text-area .scroll-pane {
+    -fx-background-color: transparent;
+}
+
+.text-area .scroll-pane .viewport {
+    -fx-background-color: transparent;
+}
+
+.text-area .scroll-pane .content {
+    -fx-background-color: #121622;
+    -fx-background-radius: 8;
+    -fx-padding: 8 10 8 10;
+}
+
+.text-area .scroll-bar:vertical,
+.text-area .scroll-bar:vertical .track {
+    -fx-background-color: #121622;
+}
+
+.text-area .scroll-bar:vertical .thumb {
+    -fx-background-color: #39405c;
+    -fx-background-radius: 6;
+}
+
+.text-area .scroll-bar:vertical .thumb:hover {
+    -fx-background-color: #4c587f;
+}
+
+.text-area .scroll-bar .increment-button,
+.text-area .scroll-bar .decrement-button {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+}
+
+.list-view {
+    -fx-background-color: #171b28;
+    -fx-border-color: #343c56;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+}
+
+.list-cell {
+    -fx-text-fill: #e2e6f2;
+    -fx-background-color: #171b28;
+}
+
+.list-cell:filled:hover {
+    -fx-background-color: #29314a;
+}
+
+.list-cell:selected {
+    -fx-background-color: #3a5f8a;
+    -fx-text-fill: white;
+}
+
+.combo-box {
+    -fx-background-color: #202739;
+    -fx-border-color: #3c4665;
+}
+
+.town-overlay {
+    -fx-background-color: rgba(10, 12, 20, 0.32);
+}
+
+.battle-stage {
+    -fx-background-color: #10131c;
+    -fx-border-color: #39405c;
+    -fx-border-radius: 8;
+}
+
+.equipment-icons {
+    -fx-alignment: center-left;
+}
+
+.hint-label {
+    -fx-text-fill: #b9bed0;
+    -fx-font-size: 12px;
+}
+
+.time-label {
+    -fx-text-fill: #ffd54f;
+    -fx-font-weight: bold;
+}
